@@ -15,22 +15,27 @@ jobs:
         latest: true
 
     - bash: |
+        corepack enable
+        corepack prepare pnpm@12.25.1 --activate
+      displayName: Set up pnpm
+
+    - bash: |
         git checkout main
       displayName: Switch back to main branch
       workingDirectory: $(Build.SourcesDirectory)/mobile-sdk-core
       name: checkoutBranch
-    - script: npm ci
-      displayName: npm install
+    - script: pnpm install --frozen-lockfile
+      displayName: pnpm install
       workingDirectory: $(Build.SourcesDirectory)/mobile-sdk-core
-    - script: npm run lint
-      displayName: npm run lint
+    - script: pnpm run lint
+      displayName: pnpm run lint
       workingDirectory: $(Build.SourcesDirectory)/mobile-sdk-core
-    - script: npm run build
-      displayName: npm run build
+    - script: pnpm run build
+      displayName: pnpm run build
       workingDirectory: $(Build.SourcesDirectory)/mobile-sdk-core
     - bash: |
-        pkgName=$(node -p "require('./package.json').name")
-        pkgVer=$(node -p "require('./package.json').version")
+        pkgName=$(node -p "require('./mobile-sdk-core/package.json').name")
+        pkgVer=$(node -p "require('./mobile-sdk-core/package.json').version")
 
         ver=$(npm view $pkgName versions --json | grep -E '("0\.20\.|"0\.30\.|"0\.31\.|"0\.32\.)' | cut -d\" -f2 | sort -V | tail -1)
 
@@ -54,9 +59,9 @@ jobs:
       displayName: Check if should publish
       workingDirectory: $(Build.SourcesDirectory)/mobile-sdk-core
       name: checkPublish
-    - bash: npm pack
+    - bash: pnpm --dir mobile-sdk-core pack --pack-destination "$(Build.SourcesDirectory)/mobile-sdk-core"
       condition: and(succeeded(), eq(variables['checkPublish.shouldPublish'], 'true'))
-      displayName: npm pack
+      displayName: pnpm pack
       workingDirectory: $(Build.SourcesDirectory)/mobile-sdk-core
     - publish: $(Build.SourcesDirectory)/mobile-sdk-core/itwin-mobile-sdk-core-$(checkPublish.version).tgz
       artifact: sdk-core-tarball
