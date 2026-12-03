@@ -1,0 +1,57 @@
+{
+  "name": "@itwin/mobile-sdk-messaging",
+  "version": "0.32.10",
+  "description": "Bentley iTwin Mobile messaging module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/iTwin/mobile-sdk-core"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "Bentley Systems, Inc.",
+    "url": "http://www.bentley.com"
+  },
+  "main": "lib/mobile-sdk-messaging.js",
+  "types": "lib/mobile-sdk-messaging.d.ts",
+  "typesVersions": {
+    "*": {
+      "backend": ["lib/mobile-sdk-messaging-backend.d.ts"]
+    }
+  },
+  "files": [
+    "lib/**/*",
+    "!lib/**/*.map"
+  ],
+  "exports": {
+    ".": "./lib/mobile-sdk-messaging.js",
+    "./backend": "./lib/mobile-sdk-messaging-backend.js"
+  },
+  "scripts": {
+    "build": "tsc 1>&2",
+    "clean": "rimraf lib",
+    "lint": "eslint -f visualstudio \"./src/**/*.ts\" 1>&2",
+    "test": "pnpm run build && node --test test/*.test.cjs"
+  },
+  "dependencies": {
+    "base64-js": "^1.5.1"
+  },
+  "peerDependencies": {
+    "@itwin/core-bentley": "catalog:itwinjs-core",
+    "@itwin/core-mobile": "catalog:itwinjs-core"
+  },
+  "peerDependenciesMeta": {
+    "@itwin/core-mobile": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@itwin/core-bentley": "catalog:itwinjs-core",
+    "@itwin/core-mobile": "catalog:itwinjs-core",
+    "@itwin/eslint-plugin": "catalog:build-tools",
+    "@typescript-eslint/eslint-plugin": "catalog:build-tools",
+    "@typescript-eslint/parser": "catalog:build-tools",
+    "eslint": "catalog:build-tools",
+    "rimraf": "catalog:build-tools",
+    "typescript": "catalog:build-tools"
+  }
+}

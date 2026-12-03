@@ -4,8 +4,24 @@ stages:
   jobs:
     - template: ci.yaml
 
+- stage: PublishMessagingNpmjs
+  displayName: Publish mobile-sdk-messaging to Npmjs
+  condition: and(succeeded(), eq(variables['Build.SourceBranch'], 'refs/heads/main'), eq(dependencies.BuildCore.outputs['Build.checkPublish.shouldPublish'], 'true'), eq(variables['performingRelease'], 'true'))
+  variables:
+    version: $[ stageDependencies.BuildCore.Build.outputs['checkPublish.version'] ]
+
+  jobs:
+    - template: templates/npmjs-publish-deployment.yaml@build-pipeline-scripts
+      parameters:
+        path: itwin-mobile-sdk-messaging-$(version).tgz
+        artifactName: sdk-messaging-tarball
+        releaseTag: latest
+
 - stage: PublishCoreNpmjs
   displayName: Publish mobile-sdk-core to Npmjs
+  dependsOn:
+    - BuildCore
+    - PublishMessagingNpmjs
   condition: and(succeeded(), eq(variables['Build.SourceBranch'], 'refs/heads/main'), eq(dependencies.BuildCore.outputs['Build.checkPublish.shouldPublish'], 'true'), eq(variables['performingRelease'], 'true'))
   variables:
     version: $[ stageDependencies.BuildCore.Build.outputs['checkPublish.version'] ]
