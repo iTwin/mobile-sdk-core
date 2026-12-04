@@ -59,11 +59,17 @@ jobs:
       displayName: Check if should publish
       workingDirectory: $(Build.SourcesDirectory)/mobile-sdk-core
       name: checkPublish
-    - bash: pnpm --dir mobile-sdk-core pack --pack-destination "$(Build.SourcesDirectory)/mobile-sdk-core"
+    - bash: |
+        pnpm --dir mobile-sdk-messaging pack --pack-destination "$(Build.SourcesDirectory)/mobile-sdk-core"
+        pnpm --dir mobile-sdk-core pack --pack-destination "$(Build.SourcesDirectory)/mobile-sdk-core"
       condition: and(succeeded(), eq(variables['checkPublish.shouldPublish'], 'true'))
       displayName: pnpm pack
       workingDirectory: $(Build.SourcesDirectory)/mobile-sdk-core
     - publish: $(Build.SourcesDirectory)/mobile-sdk-core/itwin-mobile-sdk-core-$(checkPublish.version).tgz
       artifact: sdk-core-tarball
-      displayName: Publish packed file
+      displayName: Publish packed mobile-sdk-core file
+      condition: and(succeeded(), eq(variables['checkPublish.shouldPublish'], 'true'))
+    - publish: $(Build.SourcesDirectory)/mobile-sdk-core/itwin-mobile-sdk-messaging-$(checkPublish.version).tgz
+      artifact: sdk-messaging-tarball
+      displayName: Publish packed mobile-sdk-messaging file
       condition: and(succeeded(), eq(variables['checkPublish.shouldPublish'], 'true'))

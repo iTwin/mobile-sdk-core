@@ -2,7 +2,7 @@
 * Copyright (c) Bentley Systems, Incorporated. All rights reserved.
 * See LICENSE.md in the project root for license terms and full copyright notice.
 *--------------------------------------------------------------------------------------------*/
-import { Messenger } from "./Messenger";
+import { Messenger } from "@itwin/mobile-sdk-messaging";
 import { MobileCore } from "./MobileCore";
 
 /**

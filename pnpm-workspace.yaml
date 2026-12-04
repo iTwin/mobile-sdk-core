@@ -1,5 +1,8 @@
 packages:
   - mobile-sdk-core
+  - mobile-sdk-messaging
+
+linkWorkspacePackages: true
 
 allowBuilds:
   '@bentley/imodeljs-native': true
