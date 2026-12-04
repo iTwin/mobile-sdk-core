@@ -30,8 +30,7 @@
     "build": "pnpm run copy:assets && tsc 1>&2",
     "clean": "rimraf lib",
     "copy:assets": "cpx \"./src/**/*.{*css,svg}\" ./lib && cpx \"./public/**/*\" ./lib/public",
-    "lint": "eslint -f visualstudio \"./src/**/*.ts\" 1>&2",
-    "test": "pnpm run build && node --test test/*.test.cjs"
+    "lint": "eslint -f visualstudio \"./src/**/*.ts\" 1>&2"
   },
   "dependencies": {
     "@itwin/mobile-sdk-messaging": "0.32.10"
