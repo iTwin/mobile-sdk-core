@@ -36,22 +36,25 @@
     "base64-js": "^1.5.1"
   },
   "peerDependencies": {
-    "@itwin/core-bentley": "catalog:itwinjs-core",
-    "@itwin/core-mobile": "catalog:itwinjs-core"
+    "@itwin/core-bentley": "5.15.0",
+    "@itwin/core-mobile": "5.15.0"
   },
   "peerDependenciesMeta": {
+    "@itwin/core-bentley": {
+      "optional": true
+    },
     "@itwin/core-mobile": {
       "optional": true
     }
   },
   "devDependencies": {
-    "@itwin/core-bentley": "catalog:itwinjs-core",
-    "@itwin/core-mobile": "catalog:itwinjs-core",
-    "@itwin/eslint-plugin": "catalog:build-tools",
-    "@typescript-eslint/eslint-plugin": "catalog:build-tools",
-    "@typescript-eslint/parser": "catalog:build-tools",
-    "eslint": "catalog:build-tools",
-    "rimraf": "catalog:build-tools",
-    "typescript": "catalog:build-tools"
+    "@itwin/core-bentley": "5.15.0",
+    "@itwin/core-mobile": "5.15.0",
+    "@itwin/eslint-plugin": "5.2.1",
+    "@typescript-eslint/eslint-plugin": "^8.34.1",
+    "@typescript-eslint/parser": "^8.34.1",
+    "eslint": "^9.11.1",
+    "rimraf": "^6.0.1",
+    "typescript": "~5.0.2"
   }
 }

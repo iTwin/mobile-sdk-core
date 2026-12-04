@@ -181,146 +181,82 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
-catalogs:
-  build-tools:
-    '@itwin/eslint-plugin':
-      specifier: 5.2.1
-      version: 5.2.1
-    '@typescript-eslint/eslint-plugin':
-      specifier: ^8.34.1
-      version: 8.34.1
-    '@typescript-eslint/parser':
-      specifier: ^8.34.1
-      version: 8.34.1
-    eslint:
-      specifier: ^9.11.1
-      version: 9.29.0
-    rimraf:
-      specifier: ^6.0.1
-      version: 6.0.1
-    typescript:
-      specifier: ~5.0.2
-      version: 5.0.4
-  itwinjs-core:
-    '@itwin/appui-abstract':
-      specifier: 5.15.0
-      version: 5.15.0
-    '@itwin/core-bentley':
-      specifier: 5.15.0
-      version: 5.15.0
-    '@itwin/core-common':
-      specifier: 5.15.0
-      version: 5.15.0
-    '@itwin/core-frontend':
-      specifier: 5.15.0
-      version: 5.15.0
-    '@itwin/core-geometry':
-      specifier: 5.15.0
-      version: 5.15.0
-    '@itwin/core-i18n':
-      specifier: 5.15.0
-      version: 5.15.0
-    '@itwin/core-markup':
-      specifier: 5.15.0
-      version: 5.15.0
-    '@itwin/core-mobile':
-      specifier: 5.15.0
-      version: 5.15.0
-    '@itwin/core-orbitgt':
-      specifier: 5.15.0
-      version: 5.15.0
-    '@itwin/core-quantity':
-      specifier: 5.15.0
-      version: 5.15.0
-    '@itwin/ecschema-metadata':
-      specifier: 5.15.0
-      version: 5.15.0
-    '@itwin/presentation-common':
-      specifier: 5.15.0
-      version: 5.15.0
-    '@itwin/presentation-frontend':
-      specifier: 5.15.0
-      version: 5.15.0
-    '@itwin/webgl-compatibility':
-      specifier: 5.15.0
-      version: 5.15.0
-
 importers:
 
   .:
     devDependencies:
       '@itwin/eslint-plugin':
-        specifier: catalog:build-tools
+        specifier: 5.2.1
         version: 5.2.1(eslint@9.29.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.0.4)
 
   mobile-sdk-core:
     dependencies:
       '@itwin/mobile-sdk-messaging':
-        specifier: workspace:*
+        specifier: 0.32.10
         version: link:../mobile-sdk-messaging
     devDependencies:
       '@itwin/appui-abstract':
-        specifier: catalog:itwinjs-core
+        specifier: 5.15.0
         version: 5.15.0(@itwin/core-bentley@5.15.0)
       '@itwin/core-bentley':
-        specifier: catalog:itwinjs-core
+        specifier: 5.15.0
         version: 5.15.0
       '@itwin/core-common':
-        specifier: catalog:itwinjs-core
+        specifier: 5.15.0
         version: 5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-geometry@5.15.0)
       '@itwin/core-frontend':
-        specifier: catalog:itwinjs-core
+        specifier: 5.15.0
         version: 5.15.0(@itwin/appui-abstract@5.15.0(@itwin/core-bentley@5.15.0))(@itwin/core-bentley@5.15.0)(@itwin/core-common@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-geometry@5.15.0))(@itwin/core-geometry@5.15.0)(@itwin/core-orbitgt@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0))(@itwin/ecschema-metadata@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0)))(@itwin/ecschema-rpcinterface-common@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-common@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-geometry@5.15.0))(@itwin/core-geometry@5.15.0)(@itwin/ecschema-metadata@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0))))
       '@itwin/core-geometry':
-        specifier: catalog:itwinjs-core
+        specifier: 5.15.0
         version: 5.15.0
       '@itwin/core-i18n':
-        specifier: catalog:itwinjs-core
+        specifier: 5.15.0
         version: 5.15.0(@itwin/core-bentley@5.15.0)
       '@itwin/core-markup':
-        specifier: catalog:itwinjs-core
+        specifier: 5.15.0
         version: 5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-common@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-geometry@5.15.0))(@itwin/core-frontend@5.15.0(@itwin/appui-abstract@5.15.0(@itwin/core-bentley@5.15.0))(@itwin/core-bentley@5.15.0)(@itwin/core-common@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-geometry@5.15.0))(@itwin/core-geometry@5.15.0)(@itwin/core-orbitgt@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0))(@itwin/ecschema-metadata@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0)))(@itwin/ecschema-rpcinterface-common@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-common@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-geometry@5.15.0))(@itwin/core-geometry@5.15.0)(@itwin/ecschema-metadata@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0)))))(@itwin/core-geometry@5.15.0)
       '@itwin/core-mobile':
-        specifier: catalog:itwinjs-core
+        specifier: 5.15.0
         version: 5.15.0(73424cf99a1806a47bbc14fb6a00995c)
       '@itwin/core-orbitgt':
-        specifier: catalog:itwinjs-core
+        specifier: 5.15.0
         version: 5.15.0
       '@itwin/core-quantity':
-        specifier: catalog:itwinjs-core
+        specifier: 5.15.0
         version: 5.15.0(@itwin/core-bentley@5.15.0)
       '@itwin/ecschema-metadata':
-        specifier: catalog:itwinjs-core
+        specifier: 5.15.0
         version: 5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0))
       '@itwin/eslint-plugin':
-        specifier: catalog:build-tools
+        specifier: 5.2.1
         version: 5.2.1(eslint@9.29.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.0.4)
       '@itwin/presentation-common':
-        specifier: catalog:itwinjs-core
+        specifier: 5.15.0
         version: 5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-common@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-geometry@5.15.0))(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0))(@itwin/ecschema-metadata@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0)))
       '@itwin/presentation-frontend':
-        specifier: catalog:itwinjs-core
+        specifier: 5.15.0
         version: 5.15.0(9e0fe40ee92e97a0653192897dae17c5)
       '@itwin/webgl-compatibility':
-        specifier: catalog:itwinjs-core
+        specifier: 5.15.0
         version: 5.15.0
       '@typescript-eslint/eslint-plugin':
-        specifier: catalog:build-tools
+        specifier: ^8.34.1
         version: 8.34.1(@typescript-eslint/parser@8.34.1(eslint@9.29.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.0.4))(eslint@9.29.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.0.4)
       '@typescript-eslint/parser':
-        specifier: catalog:build-tools
+        specifier: ^8.34.1
         version: 8.34.1(eslint@9.29.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.0.4)
       cpx2:
         specifier: ^4.2.0
         version: 4.2.3(supports-color@7.2.0)
       eslint:
-        specifier: catalog:build-tools
+        specifier: ^9.11.1
         version: 9.29.0(supports-color@7.2.0)
       rimraf:
-        specifier: catalog:build-tools
+        specifier: ^6.0.1
         version: 6.0.1
       typescript:
-        specifier: catalog:build-tools
+        specifier: ~5.0.2
         version: 5.0.4
 
   mobile-sdk-messaging:
@@ -330,28 +266,28 @@ importers:
         version: 1.5.1
     devDependencies:
       '@itwin/core-bentley':
-        specifier: catalog:itwinjs-core
+        specifier: 5.15.0
         version: 5.15.0
       '@itwin/core-mobile':
-        specifier: catalog:itwinjs-core
+        specifier: 5.15.0
         version: 5.15.0(73424cf99a1806a47bbc14fb6a00995c)
       '@itwin/eslint-plugin':
-        specifier: catalog:build-tools
+        specifier: 5.2.1
         version: 5.2.1(eslint@9.29.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.0.4)
       '@typescript-eslint/eslint-plugin':
-        specifier: catalog:build-tools
+        specifier: ^8.34.1
         version: 8.34.1(@typescript-eslint/parser@8.34.1(eslint@9.29.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.0.4))(eslint@9.29.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.0.4)
       '@typescript-eslint/parser':
-        specifier: catalog:build-tools
+        specifier: ^8.34.1
         version: 8.34.1(eslint@9.29.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.0.4)
       eslint:
-        specifier: catalog:build-tools
+        specifier: ^9.11.1
         version: 9.29.0(supports-color@7.2.0)
       rimraf:
-        specifier: catalog:build-tools
+        specifier: ^6.0.1
         version: 6.0.1
       typescript:
-        specifier: catalog:build-tools
+        specifier: ~5.0.2
         version: 5.0.4
 
 packages:

@@ -9,6 +9,6 @@
     "test": "pnpm -r run test"
   },
   "devDependencies": {
-    "@itwin/eslint-plugin": "catalog:build-tools"
+    "@itwin/eslint-plugin": "5.2.1"
   }
 }

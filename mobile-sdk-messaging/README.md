@@ -10,6 +10,8 @@ This is pre-release software and provided as-is.
 
 The **@itwin/mobile-sdk-messaging** package enables communication between JavaScript and native UI layer using asynchronous queries. For native UI side, the mobile application should set up messaging using [iTwin/mobile-sdk-ios](https://github.com/iTwin/mobile-sdk-ios) or [iTwin/mobile-sdk-android](https://github.com/iTwin/mobile-sdk-android).
 
+The backend entry point requires the optional peer dependencies `@itwin/core-bentley` and `@itwin/core-mobile`.
+
 ## Frontend messaging
 
 `Messenger` exchanges queries and responses with the native Android/iOS SDK using authenticated
