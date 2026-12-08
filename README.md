@@ -27,5 +27,5 @@ pnpm lint
 Scripts for individual packages can be ran using `--filter`, e.g.:
 
 ```sh
-npm --filter @itwin/mobile-sdk-messaging test
+pnpm --filter @itwin/mobile-sdk-messaging test
 ```
