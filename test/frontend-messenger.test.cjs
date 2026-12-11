@@ -82,7 +82,7 @@ for (const platform of ["android", "ios"]) {
     request("quoted'\\name", 42);
     request("error", 43);
     await new Promise(setImmediate);
-    assert.equal(received[0][0], "quoted'\\namee");
+    assert.equal(received[0][0], "quoted'\\name");
     assert.deepEqual(received[0][1], { value: "\u4e16\u754c" });
     assert.equal(f.sent.find((m) => m.queryId === 42).response, "\u00e9");
     assert.equal(f.sent.find((m) => m.queryId === 43).error.Description, "handler failed");
