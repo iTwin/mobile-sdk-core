@@ -200,7 +200,7 @@ export class MobileCore {
     const searchParams = this.urlSearchParams;
     const value = searchParams.get(name);
     if (value !== null) {
-      return decodeURIComponent(value);
+      return decodeURIComponet(value);
     }
     return undefined;
   }
