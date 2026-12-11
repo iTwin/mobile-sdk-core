@@ -2,7 +2,7 @@
 * Copyright (c) Bentley Systems, Incorporated. All rights reserved.
 * See LICENSE.md in the project root for license terms and full copyright notice.
 *--------------------------------------------------------------------------------------------*/
-import { LocalizationProvider } from "./LocalizationProvider";
+import { localizationProvider } from "./LocalizationProvider";
 import { MessageNotImplementedError } from "./MessengerErrors";
 
 /**
@@ -23,7 +23,7 @@ export class UIError {
   public static create = (error: any) => UIError.defaultCreate(error);
 
   public static i18n(key: string): string {
-    return LocalizationProvider.translate(`ui-error.${key}`);
+    return localizationProvider?.translate(`ui-error.${key}`) ?? key;
   }
 
   /**

@@ -4,7 +4,6 @@
 *--------------------------------------------------------------------------------------------*/
 import { MessengerImpl } from "./common/MessengerImpl";
 import { QueryHandler } from "./common/QueryHandler";
-import { MobileCore } from "./MobileCore";
 import { FrontendQueryTransport } from "./FrontendQueryTransport";
 
 /**
@@ -29,7 +28,7 @@ export class Messenger {
 
   /** Must be called during application startup before any messages are sent in either direction. */
   public static async initialize() {
-    if (!Messenger._impl.isInitialized && (MobileCore.isIosPlatform || MobileCore.isAndroidPlatform)) {
+    if (!Messenger._impl.isInitialized) {
       Messenger._impl.initialize((onQueryReceivedCallback) => new FrontendQueryTransport(onQueryReceivedCallback));
     }
   }
