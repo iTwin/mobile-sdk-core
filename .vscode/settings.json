@@ -1,5 +1,6 @@
 {
   "eslint.useFlatConfig": true,
+  "eslint.workingDirectories": ["./mobile-sdk-core"],
   "files.insertFinalNewline": true,
-  "typescript.tsdk": "node_modules/typescript/lib"
+  "typescript.tsdk": "mobile-sdk-core/node_modules/typescript/lib"
 }
