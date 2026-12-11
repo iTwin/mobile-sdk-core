@@ -3,6 +3,8 @@ stages:
   displayName: Build mobile-sdk-core
   jobs:
     - template: ci.yaml
+      parameters:
+        isPullRequestValidation: ${{ eq(variables['Build.Reason'], 'PullRequest') }}
 
 - stage: PublishCoreNpmjs
   displayName: Publish mobile-sdk-core to Npmjs

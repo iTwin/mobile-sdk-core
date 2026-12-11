@@ -1,10 +1,19 @@
+parameters:
+  - name: isPullRequestValidation
+    type: boolean
+
 jobs:
 - job: Build
   pool:
     vmImage: ubuntu-latest
   steps:
-    - checkout: mobile-sdk-core
-      clean: all
+    - ${{ if parameters.isPullRequestValidation }}:
+      - checkout: self
+        clean: all
+        path: s/mobile-sdk-core
+    - ${{ else }}:
+      - checkout: mobile-sdk-core
+        clean: all
     - checkout: mobile-ui-react
       clean: all
 
@@ -14,51 +23,57 @@ jobs:
         version: 20.x
         latest: true
 
-    - bash: |
-        git checkout main
-      displayName: Switch back to main branch
-      workingDirectory: $(Build.SourcesDirectory)/mobile-sdk-core
-      name: checkoutBranch
+    - ${{ if not(parameters.isPullRequestValidation) }}:
+      - bash: |
+          git checkout main
+        displayName: Switch back to main branch
+        workingDirectory: $(Build.SourcesDirectory)/mobile-sdk-core
+        name: checkoutBranch
     - script: npm ci
       displayName: npm install
       workingDirectory: $(Build.SourcesDirectory)/mobile-sdk-core
     - script: npm run lint
       displayName: npm run lint
       workingDirectory: $(Build.SourcesDirectory)/mobile-sdk-core
-    - script: npm run build
-      displayName: npm run build
-      workingDirectory: $(Build.SourcesDirectory)/mobile-sdk-core
-    - bash: |
-        pkgName=$(node -p "require('./package.json').name")
-        pkgVer=$(node -p "require('./package.json').version")
+    - ${{ if parameters.isPullRequestValidation }}:
+      - script: npm test
+        displayName: npm test
+        workingDirectory: $(Build.SourcesDirectory)/mobile-sdk-core
+    - ${{ else }}:
+      - script: npm run build
+        displayName: npm run build
+        workingDirectory: $(Build.SourcesDirectory)/mobile-sdk-core
+      - bash: |
+          pkgName=$(node -p "require('./package.json').name")
+          pkgVer=$(node -p "require('./package.json').version")
 
-        ver=$(npm view $pkgName versions --json | grep -E '("0\.20\.|"0\.30\.|"0\.31\.|"0\.32\.)' | cut -d\" -f2 | sort -V | tail -1)
+          ver=$(npm view $pkgName versions --json | grep -E '("0\.20\.|"0\.30\.|"0\.31\.|"0\.32\.)' | cut -d\" -f2 | sort -V | tail -1)
 
-        if [ -z "$ver" ]; then
-          ver=0.11.0
-          echo "\$ver is empty"
-        fi
+          if [ -z "$ver" ]; then
+            ver=0.11.0
+            echo "\$ver is empty"
+          fi
 
-        echo "Server version found: $ver"
-        echo "Local version found: $pkgVer"
+          echo "Server version found: $ver"
+          echo "Local version found: $pkgVer"
 
-        if [ "$ver" != "$pkgVer" ] && [ "$(printf '%s\n' "$ver" "$pkgVer" | sort -V | head -n1)" = "$ver" ]; then 
-          newer=true
-        else
-          newer=false
-        fi
+          if [ "$ver" != "$pkgVer" ] && [ "$(printf '%s\n' "$ver" "$pkgVer" | sort -V | head -n1)" = "$ver" ]; then 
+            newer=true
+          else
+            newer=false
+          fi
 
-        echo "##vso[task.setvariable variable=shouldPublish;isOutput=true]$newer"
-        echo "##vso[task.setvariable variable=version;isOutput=true]$pkgVer"
-        echo "Should publish: $newer"
-      displayName: Check if should publish
-      workingDirectory: $(Build.SourcesDirectory)/mobile-sdk-core
-      name: checkPublish
-    - bash: npm pack
-      condition: and(succeeded(), eq(variables['checkPublish.shouldPublish'], 'true'))
-      displayName: npm pack
-      workingDirectory: $(Build.SourcesDirectory)/mobile-sdk-core
-    - publish: $(Build.SourcesDirectory)/mobile-sdk-core/itwin-mobile-sdk-core-$(checkPublish.version).tgz
-      artifact: sdk-core-tarball
-      displayName: Publish packed file
-      condition: and(succeeded(), eq(variables['checkPublish.shouldPublish'], 'true'))
+          echo "##vso[task.setvariable variable=shouldPublish;isOutput=true]$newer"
+          echo "##vso[task.setvariable variable=version;isOutput=true]$pkgVer"
+          echo "Should publish: $newer"
+        displayName: Check if should publish
+        workingDirectory: $(Build.SourcesDirectory)/mobile-sdk-core
+        name: checkPublish
+      - bash: npm pack
+        condition: and(succeeded(), eq(variables['checkPublish.shouldPublish'], 'true'))
+        displayName: npm pack
+        workingDirectory: $(Build.SourcesDirectory)/mobile-sdk-core
+      - publish: $(Build.SourcesDirectory)/mobile-sdk-core/itwin-mobile-sdk-core-$(checkPublish.version).tgz
+        artifact: sdk-core-tarball
+        displayName: Publish packed file
+        condition: and(succeeded(), eq(variables['checkPublish.shouldPublish'], 'true'))
