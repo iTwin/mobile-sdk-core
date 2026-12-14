@@ -6,7 +6,7 @@ import { BeUiEvent } from "@itwin/core-bentley";
 import { LocalBriefcaseProps, Localization } from "@itwin/core-common";
 import { EmphasizeElements, IModelApp, NativeApp, ScreenViewport } from "@itwin/core-frontend";
 import { LocalizationProvider } from "./common/LocalizationProvider";
-import { Messenger } from "./Messenger";
+import { Messenger } from "@itwin/mobile-sdk-messaging";
 import "./Geolocation"; // Just importing this activates the Polyfill.
 import "./MobileCore.scss";
 
@@ -113,7 +113,9 @@ export class MobileCore {
    */
   public static async initialize(localization: Localization): Promise<void> {
     await LocalizationProvider.initialize(localization);
-    await Messenger.initialize();
+    if (MobileCore.isIosPlatform || MobileCore.isAndroidPlatform) {
+      await Messenger.initialize();
+    }
     Messenger.onQuery("Bentley_ITM_keyboardWillShow").setHandler(MobileCore._keyboardWillShow);
     Messenger.onQuery("Bentley_ITM_keyboardDidShow").setHandler(MobileCore._keyboardDidShow);
     Messenger.onQuery("Bentley_ITM_keyboardWillHide").setHandler(MobileCore._keyboardWillHide);

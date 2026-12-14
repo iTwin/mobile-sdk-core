@@ -5,8 +5,8 @@
 const assert = require("node:assert/strict");
 const { webcrypto } = require("node:crypto");
 const { test } = require("node:test");
-const { FrontendQueryTransport } = require("../lib/mobile-sdk-core/FrontendQueryTransport");
-const { MessengerImpl } = require("../lib/mobile-sdk-core/common/MessengerImpl");
+const { FrontendQueryTransport } = require("../lib/mobile-sdk-messaging/FrontendQueryTransport");
+const { MessengerImpl } = require("../lib/mobile-sdk-messaging/common/MessengerImpl");
 
 function fixture(platform = "android", handler = async () => undefined) {
   const sent = [];

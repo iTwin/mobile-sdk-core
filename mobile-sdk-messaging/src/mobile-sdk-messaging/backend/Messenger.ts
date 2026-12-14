@@ -49,7 +49,7 @@ export class Messenger {
    */
   public static sendMessage(name: string, message?: any) {
     void Messenger.query(name, message).catch((error) => {
-      Logger.logError("mobile-sdk-core", error, { origin: "Messenger.sendMessage()", messageName: name });
+      Logger.logError("mobile-sdk-messaging", error, { origin: "Messenger.sendMessage()", messageName: name });
     });
   }
 

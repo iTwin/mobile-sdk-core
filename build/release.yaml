@@ -93,7 +93,7 @@ stages:
           timeoutInMinutes: 4320
           inputs:
             notifyUsers: $(Build.RequestedForEmail)
-            instructions: Verify that the newly published @itwin/mobile-sdk-core version is available on npmjs.org, then resume the release.
+            instructions: Verify that the newly published @itwin/mobile-sdk-core and @itwin/mobile-sdk-messaging versions are available on npmjs.org, then resume the release.
             onTimeout: reject
 
 - stage: Stage2

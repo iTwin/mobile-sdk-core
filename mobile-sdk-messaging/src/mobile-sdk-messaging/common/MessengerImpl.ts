@@ -2,7 +2,7 @@
 * Copyright (c) Bentley Systems, Incorporated. All rights reserved.
 * See LICENSE.md in the project root for license terms and full copyright notice.
 *--------------------------------------------------------------------------------------------*/
-import { LocalizationProvider } from "./LocalizationProvider";
+import { localizationProvider } from "./LocalizationProvider";
 import { MessageNotImplementedError } from "./MessengerErrors";
 import { QueryHandler } from "./QueryHandler";
 
@@ -42,8 +42,8 @@ export class MessageJsonError extends Error {
   constructor(json: string, message?: string) {
     if (message !== undefined) {
       super(message);
-    } else if (LocalizationProvider.isInitialized) {
-      super(LocalizationProvider.translate("messenger.json-error", { json }));
+    } else if (localizationProvider !== undefined) {
+      super(localizationProvider.translate("messenger.json-error", { json }));
     } else {
       super(`Messenger JSON error: ${json}.`);
     }

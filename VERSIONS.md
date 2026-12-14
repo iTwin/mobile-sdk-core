@@ -9,6 +9,7 @@ into groups based on origin:
 
 ## iTwin Mobile SDK packages:
 * `@itwin/mobile-sdk-core`
+* `@itwin/mobile-sdk-messaging`
 * `@itwin/mobile-ui-react`
 
 ## [iTwin appui](https://github.com/iTwin/appui) packages:

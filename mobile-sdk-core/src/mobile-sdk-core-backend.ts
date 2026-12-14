@@ -3,8 +3,12 @@
 * See LICENSE.md in the project root for license terms and full copyright notice.
 *--------------------------------------------------------------------------------------------*/
 // this file will contain all the backend exports for this "package"
-export * from "./mobile-sdk-core/backend/Messenger";
-export * from "./mobile-sdk-core/common/MessengerErrors";
-export * from "./mobile-sdk-core/common/QueryHandler";
-export * from "./mobile-sdk-core/common/UIError";
+export {
+  Messenger,
+  MessageNotImplementedError,
+  QueryHandler,
+  UIError,
+  UserFriendlyError,
+} from "@itwin/mobile-sdk-messaging/backend";
+export type { QueryListener } from "@itwin/mobile-sdk-messaging/backend";
 export * from "./mobile-sdk-core/backend/MobileCore";

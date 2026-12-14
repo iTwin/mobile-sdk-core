@@ -3,6 +3,7 @@
 * See LICENSE.md in the project root for license terms and full copyright notice.
 *--------------------------------------------------------------------------------------------*/
 import { Localization } from "@itwin/core-common";
+import { setLocalizationProvider } from "@itwin/mobile-sdk-messaging";
 
 /**
  * @internal
@@ -22,6 +23,7 @@ export class LocalizationProvider {
     LocalizationProvider._localization = localization;
     await localization.registerNamespace("iTwinMobileCore");
     LocalizationProvider._isInitialized = true;
+    setLocalizationProvider(LocalizationProvider);
   }
 
   public static get isInitialized() {

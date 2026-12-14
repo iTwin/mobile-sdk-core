@@ -4,7 +4,7 @@
 *--------------------------------------------------------------------------------------------*/
 import { Localization } from "@itwin/core-common";
 import { LocalizationProvider } from "../common/LocalizationProvider";
-import { Messenger } from "./Messenger";
+import { Messenger } from "@itwin/mobile-sdk-messaging/backend";
 
 /**
  * Class for top-level MobileCore functionality.

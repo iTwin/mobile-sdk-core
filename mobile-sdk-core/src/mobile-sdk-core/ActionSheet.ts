@@ -3,7 +3,7 @@
 * See LICENSE.md in the project root for license terms and full copyright notice.
 *--------------------------------------------------------------------------------------------*/
 import { ActionStyle, AlertActions, callOnSelected, extractAlertActions } from "./Alert";
-import { Messenger } from "./Messenger";
+import { Messenger } from "@itwin/mobile-sdk-messaging";
 import { MobileCore } from "./MobileCore";
 
 /**
