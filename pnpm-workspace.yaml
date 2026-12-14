@@ -1,0 +1,5 @@
+packages:
+  - mobile-sdk-core
+
+allowBuilds:
+  '@bentley/imodeljs-native': true
