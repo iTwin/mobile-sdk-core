@@ -192,54 +192,54 @@ importers:
   mobile-sdk-core:
     dependencies:
       '@itwin/mobile-sdk-messaging':
-        specifier: 0.32.10
+        specifier: 0.32.11
         version: link:../mobile-sdk-messaging
     devDependencies:
       '@itwin/appui-abstract':
-        specifier: 5.15.0
-        version: 5.15.0(@itwin/core-bentley@5.15.0)
+        specifier: 5.16.1
+        version: 5.16.1(@itwin/core-bentley@5.16.1)
       '@itwin/core-bentley':
-        specifier: 5.15.0
-        version: 5.15.0
+        specifier: 5.16.1
+        version: 5.16.1
       '@itwin/core-common':
-        specifier: 5.15.0
-        version: 5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-geometry@5.15.0)
+        specifier: 5.16.1
+        version: 5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-geometry@5.16.1)
       '@itwin/core-frontend':
-        specifier: 5.15.0
-        version: 5.15.0(@itwin/appui-abstract@5.15.0(@itwin/core-bentley@5.15.0))(@itwin/core-bentley@5.15.0)(@itwin/core-common@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-geometry@5.15.0))(@itwin/core-geometry@5.15.0)(@itwin/core-orbitgt@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0))(@itwin/ecschema-metadata@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0)))(@itwin/ecschema-rpcinterface-common@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-common@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-geometry@5.15.0))(@itwin/core-geometry@5.15.0)(@itwin/ecschema-metadata@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0))))
+        specifier: 5.16.1
+        version: 5.16.1(@itwin/appui-abstract@5.16.1(@itwin/core-bentley@5.16.1))(@itwin/core-bentley@5.16.1)(@itwin/core-common@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-geometry@5.16.1))(@itwin/core-geometry@5.16.1)(@itwin/core-orbitgt@5.16.1)(@itwin/core-quantity@5.16.1(@itwin/core-bentley@5.16.1))(@itwin/ecschema-metadata@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-quantity@5.16.1(@itwin/core-bentley@5.16.1)))(@itwin/ecschema-rpcinterface-common@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-common@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-geometry@5.16.1))(@itwin/core-geometry@5.16.1)(@itwin/ecschema-metadata@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-quantity@5.16.1(@itwin/core-bentley@5.16.1))))
       '@itwin/core-geometry':
-        specifier: 5.15.0
-        version: 5.15.0
+        specifier: 5.16.1
+        version: 5.16.1
       '@itwin/core-i18n':
-        specifier: 5.15.0
-        version: 5.15.0(@itwin/core-bentley@5.15.0)
+        specifier: 5.16.1
+        version: 5.16.1(@itwin/core-bentley@5.16.1)
       '@itwin/core-markup':
-        specifier: 5.15.0
-        version: 5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-common@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-geometry@5.15.0))(@itwin/core-frontend@5.15.0(@itwin/appui-abstract@5.15.0(@itwin/core-bentley@5.15.0))(@itwin/core-bentley@5.15.0)(@itwin/core-common@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-geometry@5.15.0))(@itwin/core-geometry@5.15.0)(@itwin/core-orbitgt@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0))(@itwin/ecschema-metadata@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0)))(@itwin/ecschema-rpcinterface-common@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-common@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-geometry@5.15.0))(@itwin/core-geometry@5.15.0)(@itwin/ecschema-metadata@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0)))))(@itwin/core-geometry@5.15.0)
+        specifier: 5.16.1
+        version: 5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-common@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-geometry@5.16.1))(@itwin/core-frontend@5.16.1(@itwin/appui-abstract@5.16.1(@itwin/core-bentley@5.16.1))(@itwin/core-bentley@5.16.1)(@itwin/core-common@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-geometry@5.16.1))(@itwin/core-geometry@5.16.1)(@itwin/core-orbitgt@5.16.1)(@itwin/core-quantity@5.16.1(@itwin/core-bentley@5.16.1))(@itwin/ecschema-metadata@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-quantity@5.16.1(@itwin/core-bentley@5.16.1)))(@itwin/ecschema-rpcinterface-common@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-common@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-geometry@5.16.1))(@itwin/core-geometry@5.16.1)(@itwin/ecschema-metadata@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-quantity@5.16.1(@itwin/core-bentley@5.16.1)))))(@itwin/core-geometry@5.16.1)
       '@itwin/core-mobile':
-        specifier: 5.15.0
-        version: 5.15.0(73424cf99a1806a47bbc14fb6a00995c)
+        specifier: 5.16.1
+        version: 5.16.1(e6d8db19e24bb5e8a7451374603a9886)
       '@itwin/core-orbitgt':
-        specifier: 5.15.0
-        version: 5.15.0
+        specifier: 5.16.1
+        version: 5.16.1
       '@itwin/core-quantity':
-        specifier: 5.15.0
-        version: 5.15.0(@itwin/core-bentley@5.15.0)
+        specifier: 5.16.1
+        version: 5.16.1(@itwin/core-bentley@5.16.1)
       '@itwin/ecschema-metadata':
-        specifier: 5.15.0
-        version: 5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0))
+        specifier: 5.16.1
+        version: 5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-quantity@5.16.1(@itwin/core-bentley@5.16.1))
       '@itwin/eslint-plugin':
         specifier: 5.2.1
         version: 5.2.1(eslint@9.29.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.0.4)
       '@itwin/presentation-common':
-        specifier: 5.15.0
-        version: 5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-common@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-geometry@5.15.0))(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0))(@itwin/ecschema-metadata@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0)))
+        specifier: 5.16.1
+        version: 5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-common@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-geometry@5.16.1))(@itwin/core-quantity@5.16.1(@itwin/core-bentley@5.16.1))(@itwin/ecschema-metadata@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-quantity@5.16.1(@itwin/core-bentley@5.16.1)))
       '@itwin/presentation-frontend':
-        specifier: 5.15.0
-        version: 5.15.0(9e0fe40ee92e97a0653192897dae17c5)
+        specifier: 5.16.1
+        version: 5.16.1(5e1df10be6d27f5c7d24c4471f6f98f9)
       '@itwin/webgl-compatibility':
-        specifier: 5.15.0
-        version: 5.15.0
+        specifier: 5.16.1
+        version: 5.16.1
       '@typescript-eslint/eslint-plugin':
         specifier: ^8.34.1
         version: 8.34.1(@typescript-eslint/parser@8.34.1(eslint@9.29.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.0.4))(eslint@9.29.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.0.4)
@@ -266,11 +266,11 @@ importers:
         version: 1.5.1
     devDependencies:
       '@itwin/core-bentley':
-        specifier: 5.15.0
-        version: 5.15.0
+        specifier: 5.16.1
+        version: 5.16.1
       '@itwin/core-mobile':
-        specifier: 5.15.0
-        version: 5.15.0(73424cf99a1806a47bbc14fb6a00995c)
+        specifier: 5.16.1
+        version: 5.16.1(e6d8db19e24bb5e8a7451374603a9886)
       '@itwin/eslint-plugin':
         specifier: 5.2.1
         version: 5.2.1(eslint@9.29.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.0.4)
@@ -351,8 +351,8 @@ packages:
     resolution: {integrity: sha512-v+oN26xP4YIlQsbQ/CbTH1WG5m/l/DjKKZNy/Kp3f/AFvbgt7Em/D0FeMM3O2hX0YzeN2M16W8lOpyhIkfCBcQ==}
     engines: {node: '>=6.9.0'}
 
-  '@bentley/imodeljs-native@5.15.39':
-    resolution: {integrity: sha512-oEQG0z2wtqzv9zhld+kv1pl9PecL3ZRsqv6GS4uuWeAdcQafD/1ugDzlLkHdtAV3w/wlrwt6F2oxOPu/iasvWw==}
+  '@bentley/imodeljs-native@5.16.46':
+    resolution: {integrity: sha512-isjj5Hq/bb2vCeWQwm6Jp3stY6DnIzGsoNZYhwCtkujF/hvBdQqOwwiZdCKqnJN4B0QWI1eAe3pB6GJXcuh2DQ==}
 
   '@es-joy/jsdoccomment@0.50.2':
     resolution: {integrity: sha512-YAdE/IJSpwbOTiaURNCKECdAwqrJuFiZhylmesBcIRawtYKnBR2wxPhoIewMg+Yu+QuYvHfJNReWpoxGBKOChA==}
@@ -432,10 +432,10 @@ packages:
     resolution: {integrity: sha512-O8jcjabXaleOG9DQ0+ARXWZBTfnP4WNAqzuiJK7ll44AmxGKv/J2M4TPjxjY3znBCfvBXFzucm1twdyFybFqEA==}
     engines: {node: '>=12'}
 
-  '@itwin/appui-abstract@5.15.0':
-    resolution: {integrity: sha512-xEi+aohVJR2aBrfvYc+YLilvz/C8iIW1iAOJuDLIfjuon9PjDFYVxisxbdzWQGYRwvWJGhvgQWVu/fSS783fpw==}
+  '@itwin/appui-abstract@5.16.1':
+    resolution: {integrity: sha512-vSpz889/TZSy/mOxUkAeBJhOzIAOskrUw4rwme6H3cV+U/mYzb04GUFHp71g/cTN+cSnI64yS9Og0jIZll/vsQ==}
     peerDependencies:
-      '@itwin/core-bentley': 5.15.0
+      '@itwin/core-bentley': 5.16.1
 
   '@itwin/cloud-agnostic-core@3.2.0':
     resolution: {integrity: sha512-Twkh/qUvpK9iYXi/6Xf4jt17xBvNg6/W3mR7aOMfITwcD1fV8MkvGC/xOvpszstYKZanWYL427KEVnu2BUl0sQ==}
@@ -448,87 +448,87 @@ packages:
       reflect-metadata:
         optional: true
 
-  '@itwin/core-backend@5.15.0':
-    resolution: {integrity: sha512-DI2rXRZoot5/hw6x1G9zomZ81l7hspTOjUFJWX4R27FSC4GrTk9dFfV+wHhXWtpX6iB2k1okY4g7sRbict2CZg==}
-    engines: {node: ^20.0.0 || ^22.0.0 || ^24.0.0}
+  '@itwin/core-backend@5.16.1':
+    resolution: {integrity: sha512-8AWcj6K/lxb+epnhO2LUbAqxjTF3CEOzvTv8iKcwp0xMCFMX5o6AU9dsRAE+6ZBFfLZp45Pn+6Tzy2mtwg6zuw==}
+    engines: {node: ^20.0.0 || ^22.0.0 || ^24.0.0 || ^26.0.0}
     peerDependencies:
-      '@itwin/core-bentley': 5.15.0
-      '@itwin/core-common': 5.15.0
-      '@itwin/core-geometry': 5.15.0
-      '@itwin/core-quantity': 5.15.0
-      '@itwin/ecschema-metadata': 5.15.0
+      '@itwin/core-bentley': 5.16.1
+      '@itwin/core-common': 5.16.1
+      '@itwin/core-geometry': 5.16.1
+      '@itwin/core-quantity': 5.16.1
+      '@itwin/ecschema-metadata': 5.16.1
       '@opentelemetry/api': ^1.0.4
     peerDependenciesMeta:
       '@opentelemetry/api':
         optional: true
 
-  '@itwin/core-bentley@5.15.0':
-    resolution: {integrity: sha512-jTnjr0+CoPSJmtomLLQ2S0zRkqoY0eIU/myW0BGNThVXhX9/9Ei7TZy/zJ7jmELGJ6BqgdAqQqT2l7O4nOh9yg==}
+  '@itwin/core-bentley@5.16.1':
+    resolution: {integrity: sha512-stSZr9gLEeCN3HYvIRkIkHvxB6GjwXWlGIYBlcJariIOdjd5KXcv1dhffZFrtBohgW/I3iXoPcrsBUlsmRGe8g==}
 
-  '@itwin/core-common@5.15.0':
-    resolution: {integrity: sha512-jvhLWcY1B4oYO0mfZYnKXPL33Xtp6FXvOzg6AGebyIj7SKPg/c4Vn1DDRgZtD9s7XtLfsv+ujZ/HUVAxMG+9jw==}
+  '@itwin/core-common@5.16.1':
+    resolution: {integrity: sha512-brquy+2uJtickN/qFY008cHAV+ul9yqmFkfHWRy/GevfOUHroH29XqvxbPoVhmQFBzEzKeEsmjXNZh833sonGA==}
     peerDependencies:
-      '@itwin/core-bentley': 5.15.0
-      '@itwin/core-geometry': 5.15.0
+      '@itwin/core-bentley': 5.16.1
+      '@itwin/core-geometry': 5.16.1
 
-  '@itwin/core-frontend@5.15.0':
-    resolution: {integrity: sha512-mptEG2gBoTEXyCtk1RrjOIIi3sSKAJV1bpXbKJhCcwmTOr2SUxVEkb1JGo2ptqOMl0iE3hzUI6aFbtfWtQKd7w==}
+  '@itwin/core-frontend@5.16.1':
+    resolution: {integrity: sha512-HlJ/sQ/CBp24ZEXbJPHw/u31VbJLpZk5kAkMb6rjtP8jaeOnGilyu5R2ctFAIffB3a7dscY4k8Q9P39ziT/OLw==}
     peerDependencies:
-      '@itwin/appui-abstract': 5.15.0
-      '@itwin/core-bentley': 5.15.0
-      '@itwin/core-common': 5.15.0
-      '@itwin/core-geometry': 5.15.0
-      '@itwin/core-orbitgt': 5.15.0
-      '@itwin/core-quantity': 5.15.0
-      '@itwin/ecschema-metadata': 5.15.0
-      '@itwin/ecschema-rpcinterface-common': 5.15.0
+      '@itwin/appui-abstract': 5.16.1
+      '@itwin/core-bentley': 5.16.1
+      '@itwin/core-common': 5.16.1
+      '@itwin/core-geometry': 5.16.1
+      '@itwin/core-orbitgt': 5.16.1
+      '@itwin/core-quantity': 5.16.1
+      '@itwin/ecschema-metadata': 5.16.1
+      '@itwin/ecschema-rpcinterface-common': 5.16.1
 
-  '@itwin/core-geometry@5.15.0':
-    resolution: {integrity: sha512-ZX7ej3lwSuUoDBualHjXqIJhN9UuRwP86By2r7ywMXt6jadz1ooj5BC+TuaJK57/+jcO1OsGQ73OlyQYXYMxJw==}
+  '@itwin/core-geometry@5.16.1':
+    resolution: {integrity: sha512-NGqT4glaWvnhGl0dlYU/mBh3MVl0OTahUhNcO7Exl39KgYpDSyXlRqqaG4w3Vl2YX9qwFnyQoey2X3gEKlhg5Q==}
 
-  '@itwin/core-i18n@5.15.0':
-    resolution: {integrity: sha512-IBAZ7aOw9K6d7nto1LZ5k5SZgP7LlDfOuEc5Dc5McJVwpd+RnZ06+zyGe9bM/OacPdYc5PIZyva3wz2SAxMs2A==}
+  '@itwin/core-i18n@5.16.1':
+    resolution: {integrity: sha512-A4gOq6p7uF1RJBfdIRxjPXFhALAvPPb51r9Y/tYZWbP4y17hIQ9tVTZpQQV8vngSXaaYgIIAz3WpcVnHOkdEqQ==}
     peerDependencies:
-      '@itwin/core-bentley': 5.15.0
+      '@itwin/core-bentley': 5.16.1
 
-  '@itwin/core-markup@5.15.0':
-    resolution: {integrity: sha512-Sv7WlsjAB95kGp1sh8n+9SiWDqQ3aHsoqOxm+r57xSpiCoaOKaaONZRJGNRGU0Xg5+tfqatRPlgogzUTRyEvZg==}
+  '@itwin/core-markup@5.16.1':
+    resolution: {integrity: sha512-4RVEqkZTZ01qALsbYola6adKvIwcs4HkJLhi/hldi+fkQ/0t+CAABue74xZg6u68z8xYH1TeANJ/4HfSYTwU0g==}
     peerDependencies:
-      '@itwin/core-bentley': 5.15.0
-      '@itwin/core-common': 5.15.0
-      '@itwin/core-frontend': 5.15.0
-      '@itwin/core-geometry': 5.15.0
+      '@itwin/core-bentley': 5.16.1
+      '@itwin/core-common': 5.16.1
+      '@itwin/core-frontend': 5.16.1
+      '@itwin/core-geometry': 5.16.1
 
-  '@itwin/core-mobile@5.15.0':
-    resolution: {integrity: sha512-EOb+jsSlc9rRmnDEfowpiWRUVtSmMZsFNRDFrBvMk8Xcskwdgx6BBYOaEioPVwN3JyY11DkWkqjtmFBKJVX+4A==}
+  '@itwin/core-mobile@5.16.1':
+    resolution: {integrity: sha512-qHjaO+kBHWp40+ZJGrpRknhYo9R6k4ocY+IiWQJgaPGosXK+bJi/UXWCZH7QtgFnTExp2KC0ImpiNv4J8C17Eg==}
     engines: {node: ^20.0.0 || ^22.0.0 || ^24.0.0}
     peerDependencies:
-      '@itwin/core-backend': 5.15.0
-      '@itwin/core-bentley': 5.15.0
-      '@itwin/core-common': 5.15.0
-      '@itwin/core-frontend': 5.15.0
+      '@itwin/core-backend': 5.16.1
+      '@itwin/core-bentley': 5.16.1
+      '@itwin/core-common': 5.16.1
+      '@itwin/core-frontend': 5.16.1
 
-  '@itwin/core-orbitgt@5.15.0':
-    resolution: {integrity: sha512-U2hgb4ouUB2gmwxo1LWqesIY6Y//o//amoO/i+RlKhXyEM2FebGy9gcl80INYEdkVH0lVZ4T4Z/KZ5AB4CpeIQ==}
+  '@itwin/core-orbitgt@5.16.1':
+    resolution: {integrity: sha512-YPk2UB7rWUa+W7PTs9sABIGRIGAJogXa0lxH5QMt08Sy7VKzERnAF82zbRNgoeaqr/WmdUyHKJOUISMOIjSrBw==}
 
-  '@itwin/core-quantity@5.15.0':
-    resolution: {integrity: sha512-5wlltdO+tgOPeZSUeuNkVntPNWXllkzf4VIDUKFgFQJHnJTreVOEtzTlaC+FMvHO1g5cp2WWoIV14HWkvJzumA==}
+  '@itwin/core-quantity@5.16.1':
+    resolution: {integrity: sha512-Q+CtPyDKdxNUqbc9d596zciLIy5lNSmfhm2l5LbKAs5CdLzoD92nyuBh8Vh25bjNaL+YPbUVhOm8RRErOUF62w==}
     peerDependencies:
-      '@itwin/core-bentley': 5.15.0
+      '@itwin/core-bentley': 5.16.1
 
-  '@itwin/ecschema-metadata@5.15.0':
-    resolution: {integrity: sha512-8RpFtGDGIYMe9EQDql6yzPoxoAhR5teAvcFmhQJI2qucGb4DmC415w3qEvQP9N+5grp07f05nnQr9TuvNHqZ8w==}
+  '@itwin/ecschema-metadata@5.16.1':
+    resolution: {integrity: sha512-i29aVGutpmAhvPexfwFmjTmsB911OCa7l2DOONTom0OgrVTPP7JosUdeWhaRzq0Phhm8ynrSoBY924G1PgScZA==}
     peerDependencies:
-      '@itwin/core-bentley': 5.15.0
-      '@itwin/core-quantity': 5.15.0
+      '@itwin/core-bentley': 5.16.1
+      '@itwin/core-quantity': 5.16.1
 
-  '@itwin/ecschema-rpcinterface-common@5.15.0':
-    resolution: {integrity: sha512-SFu7t5ZnID9CZGqvQbf7j/Ap1p/3oS5VtfbeM5zk7XEThy+rGdwni3XXPgAeAG4gZaZ+qreRbWU02kuQ1NFpsg==}
+  '@itwin/ecschema-rpcinterface-common@5.16.1':
+    resolution: {integrity: sha512-WN35AokpkUlUOfre/Qn9T8lWXn2VRwD7Ij24AWoq+it+zO3puJCmC7oFL21wg7DdBSH+Lx28A3eDlNH4+CoPBg==}
     peerDependencies:
-      '@itwin/core-bentley': 5.15.0
-      '@itwin/core-common': 5.15.0
-      '@itwin/core-geometry': 5.15.0
-      '@itwin/ecschema-metadata': 5.15.0
+      '@itwin/core-bentley': 5.16.1
+      '@itwin/core-common': 5.16.1
+      '@itwin/core-geometry': 5.16.1
+      '@itwin/ecschema-metadata': 5.16.1
 
   '@itwin/eslint-plugin@5.2.1':
     resolution: {integrity: sha512-iFmxAXzBYUm/yHiyp37V8Qn2oZ9iqwB1HxWX1AAhewk77JUIhO1KLY2hrBNisHx49giy7hZmIOBEaXc357z+Uw==}
@@ -560,23 +560,23 @@ packages:
       reflect-metadata:
         optional: true
 
-  '@itwin/presentation-common@5.15.0':
-    resolution: {integrity: sha512-rfxcaRmT59Dt5fK+F3luD/wWiJ6xh5DyFXcgbMJJg1gZFY4uLYkHlpo0KegvLJ604fO1WOJrNQ3gfQOBlivBjQ==}
+  '@itwin/presentation-common@5.16.1':
+    resolution: {integrity: sha512-FrDv1BCOdoKXzWbctZiCUOcBD6dpSosh5iHElJwAXi+S+WLun3feWwYT8Vyzz1gv6RRWQDpTh4wCsN5QKl+K4A==}
     peerDependencies:
-      '@itwin/core-bentley': 5.15.0
-      '@itwin/core-common': 5.15.0
-      '@itwin/core-quantity': 5.15.0
-      '@itwin/ecschema-metadata': 5.15.0
+      '@itwin/core-bentley': 5.16.1
+      '@itwin/core-common': 5.16.1
+      '@itwin/core-quantity': 5.16.1
+      '@itwin/ecschema-metadata': 5.16.1
 
-  '@itwin/presentation-frontend@5.15.0':
-    resolution: {integrity: sha512-yJOn7VqX/oFWLdhgzPdBhximGkmS8Go4F8P7i+dyXVmTZHJNxaSM+qHNiOEa1kZ5bL86qUFYp1L//2lO91rr+w==}
+  '@itwin/presentation-frontend@5.16.1':
+    resolution: {integrity: sha512-/iTywYFM1ORRsJNDZaqW5fFIvV8YXlbT/mnBAfQIr++SHfgazQudc37bmJWT6JI/jiXlVEHje+w+95Z13e0yVg==}
     peerDependencies:
-      '@itwin/core-bentley': 5.15.0
-      '@itwin/core-common': 5.15.0
-      '@itwin/core-frontend': 5.15.0
-      '@itwin/core-quantity': 5.15.0
-      '@itwin/ecschema-metadata': 5.15.0
-      '@itwin/presentation-common': 5.15.0
+      '@itwin/core-bentley': 5.16.1
+      '@itwin/core-common': 5.16.1
+      '@itwin/core-frontend': 5.16.1
+      '@itwin/core-quantity': 5.16.1
+      '@itwin/ecschema-metadata': 5.16.1
+      '@itwin/presentation-common': 5.16.1
 
   '@itwin/presentation-shared@1.2.21':
     resolution: {integrity: sha512-t1k0baVQBp14XLdQWbNVYSJEP5o+zajkIIqi+TxboQ5HDbmxOfffw24ClJ+oJ3XQnwXpkA+SEZgh7KtKXismRA==}
@@ -584,8 +584,8 @@ packages:
   '@itwin/unified-selection@1.8.5':
     resolution: {integrity: sha512-2JA/yntOHLGTNwTOH7mWHC1Hpqs3tG5fwkIf+GllI+3wjcXd7ixEHnk+gzQrwKC8Dk/qZzjrMJdNMqXGAdGqxg==}
 
-  '@itwin/webgl-compatibility@5.15.0':
-    resolution: {integrity: sha512-I6R6r1tN0gdSVMQ+/5Megmz+IKbgjSYSDhTCP4A7re2itB8Xn3t1sqtv3+R7y376NGT1+sJFE0p4abfQXHr61g==}
+  '@itwin/webgl-compatibility@5.16.1':
+    resolution: {integrity: sha512-P3f80EdFKNox6oVjjJg/8qmb8JuTmjSlFMimXfUw2IxmXKpx6R8YSz2DGy/4R4eArxecJhOoQQepTJgaaTiw4w==}
 
   '@loaders.gl/core@4.5.4':
     resolution: {integrity: sha512-mhO2TT5KWU3GbFYSQ78nPAhoeCnoUfTYjzwxzhHAhd656U4MW/Rq5CxZxM6liKk0Jt11dCQ8VT4nXu8334CmqQ==}
@@ -665,6 +665,9 @@ packages:
 
   '@types/node@25.9.9':
     resolution: {integrity: sha512-b4e2xxj/yMeT2hNlD6x7zNFiQK2Dlmkb9CQ6v3/1G2RezKN4YS2lcEv8lzGm1mhs4f2lM4yNAMI/zUDBZBBt7w==}
+
+  '@types/trusted-types@2.0.7':
+    resolution: {integrity: sha512-ScaPdn1dQczgbl0QFTeTOmVHFULt394XJgOQNoyVhZ6r2vLnMLJfBPd53SB52T/3G36VI1/g2MZaX0cwDuXsfw==}
 
   '@typescript-eslint/eslint-plugin@8.34.1':
     resolution: {integrity: sha512-STXcN6ebF6li4PxwNeFnqF8/2BNDvBupf2OPx2yWNzr6mKNGF7q49VM00Pz5FaomJyqvbXpY6PhO+T9w139YEQ==}
@@ -996,6 +999,9 @@ packages:
   doctrine@2.1.0:
     resolution: {integrity: sha512-35mSku4ZXK0vfCuHEDAwt55dg2jNajHZ1odvF+8SSr82EsZY4QmXfuWso8oEd8zRhVObSN18aM0CjSdoBX7zIw==}
     engines: {node: '>=0.10.0'}
+
+  dompurify@3.5.1:
+    resolution: {integrity: sha512-9fRTM0QJhaSDzR2y4Ym59AW3J3wvNIsQrFQmDilCsExEA/Daks2t5UXh75tE38PB7v8S2/3+JP1UT89Zo9YvEg==}
 
   draco3d@1.5.7:
     resolution: {integrity: sha512-m6WCKt/erDXcw+70IJXnG7M3awwQPAsZvJGX5zY7beBqpELw6RDGkYVU0W43AFxye4pDZ5i2Lbyc/NNGqwjUVQ==}
@@ -2051,10 +2057,9 @@ packages:
   subarg@1.0.0:
     resolution: {integrity: sha512-RIrIdRY0X1xojthNcVtgT9sjpOGagEUKpZdgBUi054OEPFo282yg+zE+t1Rj3+RqKq2xStL7uUHhY+AjbC4BXg==}
 
-  superagent@9.0.2:
-    resolution: {integrity: sha512-xuW7dzkUpcJq7QnhOsnNUgtYp3xRwpt2F7abdRYIpCsAt0hhUqia0EdxyXZQQpNmGtsCzYHryaKSV3q3GJnq7w==}
+  superagent@10.4.2:
+    resolution: {integrity: sha512-u+PFV+VKiAKKzJqnCvveNya3N+pR/8jUZs/ek6jRfE41fpSCNdFY61L7NYmSgB6I9TTFM50ywoPXRKgw2k3wKw==}
     engines: {node: '>=14.18.0'}
-    deprecated: Please upgrade to superagent v10.2.2+, see release notes at https://github.com/forwardemail/superagent/releases/tag/v10.2.2 - maintenance is supported by Forward Email @ https://forwardemail.net
 
   supports-color@7.2.0:
     resolution: {integrity: sha512-qpCAvRl9stuOHveKsn7HncJRvv501qIacKzQlO/+Lwxc9+0q2wLyv4Dfvt80/DPn2pqOBsJdDiogXGR9+OvwRw==}
@@ -2087,9 +2092,6 @@ packages:
 
   tsconfig-paths@3.15.0:
     resolution: {integrity: sha512-2Ac2RgzDe/cn48GvOe3M+o82pEFewD3UPbyoUHHdKasHwJKjds4fLXWf/Ux5kATBKN20oaFGu+jbElp1pos0mg==}
-
-  tslib@2.8.1:
-    resolution: {integrity: sha512-oJFu94HQb+KVduSUQL7wnpmqnfmLsOA/nAh6b6EH0wCEoK0/mPeXU6c3wKDV83MkOuHPRHtSXKKU99IBazS/2w==}
 
   tslib@2.9.1:
     resolution: {integrity: sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA==}
@@ -2329,7 +2331,7 @@ snapshots:
 
   '@babel/runtime@7.29.13': {}
 
-  '@bentley/imodeljs-native@5.15.39': {}
+  '@bentley/imodeljs-native@5.16.46': {}
 
   '@es-joy/jsdoccomment@0.50.2':
     dependencies:
@@ -2415,21 +2417,21 @@ snapshots:
       wrap-ansi: 8.1.0
       wrap-ansi-cjs: wrap-ansi@7.0.0
 
-  '@itwin/appui-abstract@5.15.0(@itwin/core-bentley@5.15.0)':
+  '@itwin/appui-abstract@5.16.1(@itwin/core-bentley@5.16.1)':
     dependencies:
-      '@itwin/core-bentley': 5.15.0
+      '@itwin/core-bentley': 5.16.1
 
   '@itwin/cloud-agnostic-core@3.2.0': {}
 
-  '@itwin/core-backend@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-common@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-geometry@5.15.0))(@itwin/core-geometry@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0))(@itwin/ecschema-metadata@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0)))(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)':
+  '@itwin/core-backend@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-common@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-geometry@5.16.1))(@itwin/core-geometry@5.16.1)(@itwin/core-quantity@5.16.1(@itwin/core-bentley@5.16.1))(@itwin/ecschema-metadata@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-quantity@5.16.1(@itwin/core-bentley@5.16.1)))(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)':
     dependencies:
       '@azure/storage-blob': 12.34.0(supports-color@7.2.0)
-      '@bentley/imodeljs-native': 5.15.39
-      '@itwin/core-bentley': 5.15.0
-      '@itwin/core-common': 5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-geometry@5.15.0)
-      '@itwin/core-geometry': 5.15.0
-      '@itwin/core-quantity': 5.15.0(@itwin/core-bentley@5.15.0)
-      '@itwin/ecschema-metadata': 5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0))
+      '@bentley/imodeljs-native': 5.16.46
+      '@itwin/core-bentley': 5.16.1
+      '@itwin/core-common': 5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-geometry@5.16.1)
+      '@itwin/core-geometry': 5.16.1
+      '@itwin/core-quantity': 5.16.1(@itwin/core-bentley@5.16.1)
+      '@itwin/ecschema-metadata': 5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-quantity@5.16.1(@itwin/core-bentley@5.16.1))
       '@itwin/object-storage-azure': 3.2.0(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
       form-data: 4.0.6
       fs-extra: 8.1.0
@@ -2447,83 +2449,85 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@itwin/core-bentley@5.15.0': {}
+  '@itwin/core-bentley@5.16.1': {}
 
-  '@itwin/core-common@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-geometry@5.15.0)':
+  '@itwin/core-common@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-geometry@5.16.1)':
     dependencies:
-      '@itwin/core-bentley': 5.15.0
-      '@itwin/core-geometry': 5.15.0
+      '@itwin/core-bentley': 5.16.1
+      '@itwin/core-geometry': 5.16.1
       flatbuffers: 1.12.0
       js-base64: 3.7.7
 
-  '@itwin/core-frontend@5.15.0(@itwin/appui-abstract@5.15.0(@itwin/core-bentley@5.15.0))(@itwin/core-bentley@5.15.0)(@itwin/core-common@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-geometry@5.15.0))(@itwin/core-geometry@5.15.0)(@itwin/core-orbitgt@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0))(@itwin/ecschema-metadata@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0)))(@itwin/ecschema-rpcinterface-common@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-common@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-geometry@5.15.0))(@itwin/core-geometry@5.15.0)(@itwin/ecschema-metadata@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0))))':
+  '@itwin/core-frontend@5.16.1(@itwin/appui-abstract@5.16.1(@itwin/core-bentley@5.16.1))(@itwin/core-bentley@5.16.1)(@itwin/core-common@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-geometry@5.16.1))(@itwin/core-geometry@5.16.1)(@itwin/core-orbitgt@5.16.1)(@itwin/core-quantity@5.16.1(@itwin/core-bentley@5.16.1))(@itwin/ecschema-metadata@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-quantity@5.16.1(@itwin/core-bentley@5.16.1)))(@itwin/ecschema-rpcinterface-common@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-common@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-geometry@5.16.1))(@itwin/core-geometry@5.16.1)(@itwin/ecschema-metadata@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-quantity@5.16.1(@itwin/core-bentley@5.16.1))))':
     dependencies:
-      '@itwin/appui-abstract': 5.15.0(@itwin/core-bentley@5.15.0)
-      '@itwin/core-bentley': 5.15.0
-      '@itwin/core-common': 5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-geometry@5.15.0)
-      '@itwin/core-geometry': 5.15.0
-      '@itwin/core-i18n': 5.15.0(@itwin/core-bentley@5.15.0)
-      '@itwin/core-orbitgt': 5.15.0
-      '@itwin/core-quantity': 5.15.0(@itwin/core-bentley@5.15.0)
-      '@itwin/ecschema-metadata': 5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0))
-      '@itwin/ecschema-rpcinterface-common': 5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-common@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-geometry@5.15.0))(@itwin/core-geometry@5.15.0)(@itwin/ecschema-metadata@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0)))
-      '@itwin/webgl-compatibility': 5.15.0
+      '@itwin/appui-abstract': 5.16.1(@itwin/core-bentley@5.16.1)
+      '@itwin/core-bentley': 5.16.1
+      '@itwin/core-common': 5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-geometry@5.16.1)
+      '@itwin/core-geometry': 5.16.1
+      '@itwin/core-i18n': 5.16.1(@itwin/core-bentley@5.16.1)
+      '@itwin/core-orbitgt': 5.16.1
+      '@itwin/core-quantity': 5.16.1(@itwin/core-bentley@5.16.1)
+      '@itwin/ecschema-metadata': 5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-quantity@5.16.1(@itwin/core-bentley@5.16.1))
+      '@itwin/ecschema-rpcinterface-common': 5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-common@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-geometry@5.16.1))(@itwin/core-geometry@5.16.1)(@itwin/ecschema-metadata@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-quantity@5.16.1(@itwin/core-bentley@5.16.1)))
+      '@itwin/webgl-compatibility': 5.16.1
       '@loaders.gl/core': 4.5.4
       '@loaders.gl/draco': 4.5.4(@loaders.gl/core@4.5.4)
+      dompurify: 3.5.1
       fuse.js: 3.6.1
       wms-capabilities: 0.6.0
 
-  '@itwin/core-geometry@5.15.0':
+  '@itwin/core-geometry@5.16.1':
     dependencies:
-      '@itwin/core-bentley': 5.15.0
+      '@itwin/core-bentley': 5.16.1
       flatbuffers: 1.12.0
 
-  '@itwin/core-i18n@5.15.0(@itwin/core-bentley@5.15.0)':
+  '@itwin/core-i18n@5.16.1(@itwin/core-bentley@5.16.1)':
     dependencies:
-      '@itwin/core-bentley': 5.15.0
+      '@itwin/core-bentley': 5.16.1
       i18next: 21.10.0
       i18next-browser-languagedetector: 6.1.8
       i18next-http-backend: 4.0.10
 
-  '@itwin/core-markup@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-common@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-geometry@5.15.0))(@itwin/core-frontend@5.15.0(@itwin/appui-abstract@5.15.0(@itwin/core-bentley@5.15.0))(@itwin/core-bentley@5.15.0)(@itwin/core-common@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-geometry@5.15.0))(@itwin/core-geometry@5.15.0)(@itwin/core-orbitgt@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0))(@itwin/ecschema-metadata@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0)))(@itwin/ecschema-rpcinterface-common@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-common@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-geometry@5.15.0))(@itwin/core-geometry@5.15.0)(@itwin/ecschema-metadata@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0)))))(@itwin/core-geometry@5.15.0)':
+  '@itwin/core-markup@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-common@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-geometry@5.16.1))(@itwin/core-frontend@5.16.1(@itwin/appui-abstract@5.16.1(@itwin/core-bentley@5.16.1))(@itwin/core-bentley@5.16.1)(@itwin/core-common@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-geometry@5.16.1))(@itwin/core-geometry@5.16.1)(@itwin/core-orbitgt@5.16.1)(@itwin/core-quantity@5.16.1(@itwin/core-bentley@5.16.1))(@itwin/ecschema-metadata@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-quantity@5.16.1(@itwin/core-bentley@5.16.1)))(@itwin/ecschema-rpcinterface-common@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-common@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-geometry@5.16.1))(@itwin/core-geometry@5.16.1)(@itwin/ecschema-metadata@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-quantity@5.16.1(@itwin/core-bentley@5.16.1)))))(@itwin/core-geometry@5.16.1)':
     dependencies:
-      '@itwin/core-bentley': 5.15.0
-      '@itwin/core-common': 5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-geometry@5.15.0)
-      '@itwin/core-frontend': 5.15.0(@itwin/appui-abstract@5.15.0(@itwin/core-bentley@5.15.0))(@itwin/core-bentley@5.15.0)(@itwin/core-common@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-geometry@5.15.0))(@itwin/core-geometry@5.15.0)(@itwin/core-orbitgt@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0))(@itwin/ecschema-metadata@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0)))(@itwin/ecschema-rpcinterface-common@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-common@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-geometry@5.15.0))(@itwin/core-geometry@5.15.0)(@itwin/ecschema-metadata@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0))))
-      '@itwin/core-geometry': 5.15.0
+      '@itwin/core-bentley': 5.16.1
+      '@itwin/core-common': 5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-geometry@5.16.1)
+      '@itwin/core-frontend': 5.16.1(@itwin/appui-abstract@5.16.1(@itwin/core-bentley@5.16.1))(@itwin/core-bentley@5.16.1)(@itwin/core-common@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-geometry@5.16.1))(@itwin/core-geometry@5.16.1)(@itwin/core-orbitgt@5.16.1)(@itwin/core-quantity@5.16.1(@itwin/core-bentley@5.16.1))(@itwin/ecschema-metadata@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-quantity@5.16.1(@itwin/core-bentley@5.16.1)))(@itwin/ecschema-rpcinterface-common@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-common@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-geometry@5.16.1))(@itwin/core-geometry@5.16.1)(@itwin/ecschema-metadata@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-quantity@5.16.1(@itwin/core-bentley@5.16.1))))
+      '@itwin/core-geometry': 5.16.1
       '@svgdotjs/svg.js': 3.0.16
+      dompurify: 3.5.1
 
-  '@itwin/core-mobile@5.15.0(73424cf99a1806a47bbc14fb6a00995c)':
+  '@itwin/core-mobile@5.16.1(e6d8db19e24bb5e8a7451374603a9886)':
     dependencies:
-      '@itwin/core-backend': 5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-common@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-geometry@5.15.0))(@itwin/core-geometry@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0))(@itwin/ecschema-metadata@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0)))(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
-      '@itwin/core-bentley': 5.15.0
-      '@itwin/core-common': 5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-geometry@5.15.0)
-      '@itwin/core-frontend': 5.15.0(@itwin/appui-abstract@5.15.0(@itwin/core-bentley@5.15.0))(@itwin/core-bentley@5.15.0)(@itwin/core-common@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-geometry@5.15.0))(@itwin/core-geometry@5.15.0)(@itwin/core-orbitgt@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0))(@itwin/ecschema-metadata@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0)))(@itwin/ecschema-rpcinterface-common@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-common@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-geometry@5.15.0))(@itwin/core-geometry@5.15.0)(@itwin/ecschema-metadata@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0))))
+      '@itwin/core-backend': 5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-common@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-geometry@5.16.1))(@itwin/core-geometry@5.16.1)(@itwin/core-quantity@5.16.1(@itwin/core-bentley@5.16.1))(@itwin/ecschema-metadata@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-quantity@5.16.1(@itwin/core-bentley@5.16.1)))(debug@4.4.3(supports-color@7.2.0))(supports-color@7.2.0)
+      '@itwin/core-bentley': 5.16.1
+      '@itwin/core-common': 5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-geometry@5.16.1)
+      '@itwin/core-frontend': 5.16.1(@itwin/appui-abstract@5.16.1(@itwin/core-bentley@5.16.1))(@itwin/core-bentley@5.16.1)(@itwin/core-common@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-geometry@5.16.1))(@itwin/core-geometry@5.16.1)(@itwin/core-orbitgt@5.16.1)(@itwin/core-quantity@5.16.1(@itwin/core-bentley@5.16.1))(@itwin/ecschema-metadata@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-quantity@5.16.1(@itwin/core-bentley@5.16.1)))(@itwin/ecschema-rpcinterface-common@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-common@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-geometry@5.16.1))(@itwin/core-geometry@5.16.1)(@itwin/ecschema-metadata@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-quantity@5.16.1(@itwin/core-bentley@5.16.1))))
       lodash: 4.18.1
-      superagent: 9.0.2(supports-color@7.2.0)
+      superagent: 10.4.2(supports-color@7.2.0)
       ws: 7.5.14
     transitivePeerDependencies:
       - bufferutil
       - supports-color
       - utf-8-validate
 
-  '@itwin/core-orbitgt@5.15.0': {}
+  '@itwin/core-orbitgt@5.16.1': {}
 
-  '@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0)':
+  '@itwin/core-quantity@5.16.1(@itwin/core-bentley@5.16.1)':
     dependencies:
-      '@itwin/core-bentley': 5.15.0
+      '@itwin/core-bentley': 5.16.1
 
-  '@itwin/ecschema-metadata@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0))':
+  '@itwin/ecschema-metadata@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-quantity@5.16.1(@itwin/core-bentley@5.16.1))':
     dependencies:
-      '@itwin/core-bentley': 5.15.0
-      '@itwin/core-quantity': 5.15.0(@itwin/core-bentley@5.15.0)
+      '@itwin/core-bentley': 5.16.1
+      '@itwin/core-quantity': 5.16.1(@itwin/core-bentley@5.16.1)
 
-  '@itwin/ecschema-rpcinterface-common@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-common@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-geometry@5.15.0))(@itwin/core-geometry@5.15.0)(@itwin/ecschema-metadata@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0)))':
+  '@itwin/ecschema-rpcinterface-common@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-common@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-geometry@5.16.1))(@itwin/core-geometry@5.16.1)(@itwin/ecschema-metadata@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-quantity@5.16.1(@itwin/core-bentley@5.16.1)))':
     dependencies:
-      '@itwin/core-bentley': 5.15.0
-      '@itwin/core-common': 5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-geometry@5.15.0)
-      '@itwin/core-geometry': 5.15.0
-      '@itwin/ecschema-metadata': 5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0))
+      '@itwin/core-bentley': 5.16.1
+      '@itwin/core-common': 5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-geometry@5.16.1)
+      '@itwin/core-geometry': 5.16.1
+      '@itwin/ecschema-metadata': 5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-quantity@5.16.1(@itwin/core-bentley@5.16.1))
 
   '@itwin/eslint-plugin@5.2.1(eslint@9.29.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.0.4)':
     dependencies:
@@ -2563,40 +2567,40 @@ snapshots:
       - debug
       - supports-color
 
-  '@itwin/presentation-common@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-common@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-geometry@5.15.0))(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0))(@itwin/ecschema-metadata@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0)))':
+  '@itwin/presentation-common@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-common@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-geometry@5.16.1))(@itwin/core-quantity@5.16.1(@itwin/core-bentley@5.16.1))(@itwin/ecschema-metadata@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-quantity@5.16.1(@itwin/core-bentley@5.16.1)))':
     dependencies:
-      '@itwin/core-bentley': 5.15.0
-      '@itwin/core-common': 5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-geometry@5.15.0)
-      '@itwin/core-quantity': 5.15.0(@itwin/core-bentley@5.15.0)
-      '@itwin/ecschema-metadata': 5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0))
+      '@itwin/core-bentley': 5.16.1
+      '@itwin/core-common': 5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-geometry@5.16.1)
+      '@itwin/core-quantity': 5.16.1(@itwin/core-bentley@5.16.1)
+      '@itwin/ecschema-metadata': 5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-quantity@5.16.1(@itwin/core-bentley@5.16.1))
       '@itwin/presentation-shared': 1.2.21
 
-  '@itwin/presentation-frontend@5.15.0(9e0fe40ee92e97a0653192897dae17c5)':
+  '@itwin/presentation-frontend@5.16.1(5e1df10be6d27f5c7d24c4471f6f98f9)':
     dependencies:
-      '@itwin/core-bentley': 5.15.0
-      '@itwin/core-common': 5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-geometry@5.15.0)
-      '@itwin/core-frontend': 5.15.0(@itwin/appui-abstract@5.15.0(@itwin/core-bentley@5.15.0))(@itwin/core-bentley@5.15.0)(@itwin/core-common@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-geometry@5.15.0))(@itwin/core-geometry@5.15.0)(@itwin/core-orbitgt@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0))(@itwin/ecschema-metadata@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0)))(@itwin/ecschema-rpcinterface-common@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-common@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-geometry@5.15.0))(@itwin/core-geometry@5.15.0)(@itwin/ecschema-metadata@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0))))
-      '@itwin/core-quantity': 5.15.0(@itwin/core-bentley@5.15.0)
-      '@itwin/ecschema-metadata': 5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0))
-      '@itwin/presentation-common': 5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-common@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-geometry@5.15.0))(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0))(@itwin/ecschema-metadata@5.15.0(@itwin/core-bentley@5.15.0)(@itwin/core-quantity@5.15.0(@itwin/core-bentley@5.15.0)))
+      '@itwin/core-bentley': 5.16.1
+      '@itwin/core-common': 5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-geometry@5.16.1)
+      '@itwin/core-frontend': 5.16.1(@itwin/appui-abstract@5.16.1(@itwin/core-bentley@5.16.1))(@itwin/core-bentley@5.16.1)(@itwin/core-common@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-geometry@5.16.1))(@itwin/core-geometry@5.16.1)(@itwin/core-orbitgt@5.16.1)(@itwin/core-quantity@5.16.1(@itwin/core-bentley@5.16.1))(@itwin/ecschema-metadata@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-quantity@5.16.1(@itwin/core-bentley@5.16.1)))(@itwin/ecschema-rpcinterface-common@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-common@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-geometry@5.16.1))(@itwin/core-geometry@5.16.1)(@itwin/ecschema-metadata@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-quantity@5.16.1(@itwin/core-bentley@5.16.1))))
+      '@itwin/core-quantity': 5.16.1(@itwin/core-bentley@5.16.1)
+      '@itwin/ecschema-metadata': 5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-quantity@5.16.1(@itwin/core-bentley@5.16.1))
+      '@itwin/presentation-common': 5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-common@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-geometry@5.16.1))(@itwin/core-quantity@5.16.1(@itwin/core-bentley@5.16.1))(@itwin/ecschema-metadata@5.16.1(@itwin/core-bentley@5.16.1)(@itwin/core-quantity@5.16.1(@itwin/core-bentley@5.16.1)))
       '@itwin/unified-selection': 1.8.5
       rxjs: 7.8.2
       rxjs-for-await: 1.0.0(rxjs@7.8.2)
 
   '@itwin/presentation-shared@1.2.21':
     dependencies:
-      '@itwin/core-bentley': 5.15.0
+      '@itwin/core-bentley': 5.16.1
 
   '@itwin/unified-selection@1.8.5':
     dependencies:
-      '@itwin/core-bentley': 5.15.0
+      '@itwin/core-bentley': 5.16.1
       '@itwin/presentation-shared': 1.2.21
       rxjs: 7.8.2
       rxjs-for-await: 1.0.0(rxjs@7.8.2)
 
-  '@itwin/webgl-compatibility@5.15.0':
+  '@itwin/webgl-compatibility@5.16.1':
     dependencies:
-      '@itwin/core-bentley': 5.15.0
+      '@itwin/core-bentley': 5.16.1
 
   '@loaders.gl/core@4.5.4':
     dependencies:
@@ -2686,6 +2690,9 @@ snapshots:
   '@types/node@25.9.9':
     dependencies:
       undici-types: 7.24.6
+
+  '@types/trusted-types@2.0.7':
+    optional: true
 
   '@typescript-eslint/eslint-plugin@8.34.1(@typescript-eslint/parser@8.34.1(eslint@9.29.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.0.4))(eslint@9.29.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.0.4)':
     dependencies:
@@ -2832,7 +2839,7 @@ snapshots:
       '@types/node': 25.9.9
       flatbuffers: 25.9.23
       json-with-bigint: 3.5.12
-      tslib: 2.8.1
+      tslib: 2.9.1
 
   are-docs-informative@0.0.2: {}
 
@@ -3086,6 +3093,10 @@ snapshots:
   doctrine@2.1.0:
     dependencies:
       esutils: 2.0.3
+
+  dompurify@3.5.1:
+    optionalDependencies:
+      '@types/trusted-types': 2.0.7
 
   draco3d@1.5.7: {}
 
@@ -4178,7 +4189,7 @@ snapshots:
 
   rxjs@7.8.2:
     dependencies:
-      tslib: 2.8.1
+      tslib: 2.9.1
 
   safe-array-concat@1.1.4:
     dependencies:
@@ -4368,7 +4379,7 @@ snapshots:
     dependencies:
       minimist: 1.2.8
 
-  superagent@9.0.2(supports-color@7.2.0):
+  superagent@10.4.2(supports-color@7.2.0):
     dependencies:
       component-emitter: 1.3.1
       cookiejar: 2.1.4
@@ -4408,8 +4419,6 @@ snapshots:
       json5: 1.0.2
       minimist: 1.2.8
       strip-bom: 3.0.0
-
-  tslib@2.8.1: {}
 
   tslib@2.9.1: {}
 

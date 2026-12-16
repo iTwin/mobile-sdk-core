@@ -1,6 +1,6 @@
 {
   "name": "@itwin/mobile-sdk-messaging",
-  "version": "0.32.10",
+  "version": "0.32.11",
   "description": "Bentley iTwin Mobile messaging module",
   "repository": {
     "type": "git",
@@ -15,7 +15,9 @@
   "types": "lib/mobile-sdk-messaging.d.ts",
   "typesVersions": {
     "*": {
-      "backend": ["lib/mobile-sdk-messaging-backend.d.ts"]
+      "backend": [
+        "lib/mobile-sdk-messaging-backend.d.ts"
+      ]
     }
   },
   "files": [
@@ -36,8 +38,8 @@
     "base64-js": "^1.5.1"
   },
   "peerDependencies": {
-    "@itwin/core-bentley": "5.15.0",
-    "@itwin/core-mobile": "5.15.0"
+    "@itwin/core-bentley": "5.16.1",
+    "@itwin/core-mobile": "5.16.1"
   },
   "peerDependenciesMeta": {
     "@itwin/core-bentley": {
@@ -48,8 +50,8 @@
     }
   },
   "devDependencies": {
-    "@itwin/core-bentley": "5.15.0",
-    "@itwin/core-mobile": "5.15.0",
+    "@itwin/core-bentley": "5.16.1",
+    "@itwin/core-mobile": "5.16.1",
     "@itwin/eslint-plugin": "5.2.1",
     "@typescript-eslint/eslint-plugin": "^8.34.1",
     "@typescript-eslint/parser": "^8.34.1",
